@@ -65,6 +65,8 @@ module.exports = defineConfig({
     // the OpenShift OAuth flow used by the shared CI environment.
     localK8sAuth: process.env.CYPRESS_LOCAL_K8S_AUTH === 'true',
     k8sToken: process.env.CYPRESS_K8S_TOKEN || '',
+    stageDeviceId: process.env.STAGE_DEVICE_ID || '',
+    terminalDeviceId: process.env.TERMINAL_DEVICE_ID || '',
     // auth-provider-login.cy.js: full authorize URL from `flightctl login --web --no-browser` output
     flightctlOAuthAuthorizeUrl:
       process.env.CYPRESS_FLIGHTCTL_OAUTH_AUTHORIZE_URL || process.env.FLIGHTCTL_OAUTH_AUTHORIZE_URL || '',
